@@ -23,3 +23,23 @@ You are encouraged to fork the repo and experiment with adjusting the workflows 
 | [get-versions](examples/get-versions/)                     | A workflow that outputs the versions of software installed in a Pipekit free trial cluster. Available as both a Hera and a native Workflow |
 | [hera-coinflip](examples/hera-coinflip/)                   | Runs a basic coinflip example using the Hera Python framework.                                                                             |
 | [hera-notebook-forecast](examples/hera-notebook-forecast/) | Press-play data job from a Jupyter notebook: aggregate energy demand and forecast the next day. Shows a platform abstraction over Hera.    |
+
+## Help and support
+
+### Argo Workflows support
+
+[Pipekit](https://pipekit.io/?utm_campaign=examples) employs maintainers of Argo Workflows, including a project lead maintainer (see the [Argo maintainers list](https://github.com/argoproj/argoproj/blob/main/MAINTAINERS.md)).
+Our team provides professional support for companies running Argo Workflows: we help platform teams tune pipeline performance, fix upstream bugs, and make faster technical decisions.
+Learn more at [pipekit.io/services](https://pipekit.io/services?utm_campaign=examples).
+
+For the open source project:
+
+* [Argo Workflows documentation](https://argo-workflows.readthedocs.io/)
+* [Argo Workflows on GitHub](https://github.com/argoproj/argo-workflows)
+* [Join the Argo Slack](https://argoproj.github.io/community/join-slack)
+
+### About Pipekit
+
+Pipekit is the control plane for Argo Workflows.
+Platform teams use Pipekit to manage data and CI pipelines at scale, while giving developers self-serve access to Argo.
+Try it at [pipekit.io/signup](https://pipekit.io/signup?utm_campaign=examples).
