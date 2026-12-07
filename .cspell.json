@@ -23,6 +23,7 @@
         "kubectl",
         "listdir",
         "markdownlint",
+        "signup",
         "spilts",
         "tmpl",
         "dataplatform",
